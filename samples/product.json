@@ -1,0 +1,225 @@
+{
+  "params": {
+    "product_id": "3256812407941674"
+  },
+  "response": {
+    "success": true,
+    "data": {
+      "product_id": "3256812407941674",
+      "title": "INS Korean Polka Dots Dopamine Soft TPU Phone Case for iPhone 18 17 16 15 14 13 12 Pro Max 16E 17E 18 Pro Silicone Cream Cover",
+      "url": "https://www.aliexpress.com/item/3256812407941674.html",
+      "category_id": "202229403",
+      "images": [
+        "https://ae-pic-a1.aliexpress-media.com/kf/S34be593b88f0488ca16b517948db9201i.jpg_960x960.jpg_.webp",
+        "https://ae-pic-a1.aliexpress-media.com/kf/Se0a49749fe624caf9f121c76afd9aa6c7.jpg_960x960.jpg_.webp",
+        "https://ae-pic-a1.aliexpress-media.com/kf/S1ce9e0bcc2f24e84bc9640316aaeca5bi.jpg_960x960.jpg_.webp"
+      ],
+      "video": {
+        "poster_url": "https://ae-pic-a1.aliexpress-media.com/kf/S008b02d1309f4e52958f2a9913948e78K.jpg",
+        "url": "https://video.aliexpress-media.com/play/u/ae_sg_item/3000004200160/p/1/e/6/t/10301/5000591842012.mp4"
+      },
+      "price": {
+        "currency": "USD",
+        "min": 0.99,
+        "max": 4.29,
+        "formatted_min": "$0.99",
+        "formatted_max": "$4.29",
+        "formatted_original": "$2.85",
+        "discount": "65% off"
+      },
+      "rating": {
+        "average": 4.9,
+        "positive_rate": 97.5,
+        "sold_text": "5,000+"
+      },
+      "trade_count": 5135,
+      "review_count": 80,
+      "stock": {
+        "in_stock": true,
+        "total_available": 13027
+      },
+      "sku_properties": [
+        {
+          "id": "14",
+          "name": "Color",
+          "values": [
+            {
+              "id": "10",
+              "name": "TL-T6126",
+              "image_url": "https://ae-pic-a1.aliexpress-media.com/kf/Sb8917597b08046b1b5279cfa1a43fac4o.jpg_640x640.jpg_.webp",
+              "color": "#FF0000"
+            },
+            {
+              "id": "29",
+              "name": "NH-T6127",
+              "image_url": "https://ae-pic-a1.aliexpress-media.com/kf/S89ac12d4040f4dd8802e4d4609f1b503C.jpg_640x640.jpg_.webp",
+              "color": "#FFFFFF"
+            },
+            {
+              "id": "173",
+              "name": "FE-T6128",
+              "image_url": "https://ae-pic-a1.aliexpress-media.com/kf/S0a2d16ef569d4b6aa9850e903d5bd3b8e.jpg_640x640.jpg_.webp",
+              "color": "#0080FF"
+            }
+          ]
+        },
+        {
+          "id": "263619383",
+          "name": "Compatibility by Model",
+          "values": [
+            {
+              "id": "46471973",
+              "name": "iPhone 15"
+            },
+            {
+              "id": "12870894957",
+              "name": "iPhone 13 Pro"
+            },
+            {
+              "id": "33534641139",
+              "name": "iPhone 16"
+            }
+          ]
+        }
+      ],
+      "variants": [
+        {
+          "sku_id": "12000060187897503",
+          "options": {
+            "Color": "FE-T6128",
+            "Compatibility by Model": "iPhone 16 Pro Max"
+          },
+          "price": {
+            "amount": 0.99,
+            "formatted": "$0.99",
+            "original_amount": 4.29,
+            "formatted_original": "$4.29",
+            "currency": "USD"
+          },
+          "in_stock": true,
+          "stock": 3,
+          "stock_text": "Only 3 left",
+          "max_per_order": 1,
+          "image_url": "https://ae-pic-a1.aliexpress-media.com/kf/S0a2d16ef569d4b6aa9850e903d5bd3b8e.jpg_640x640.jpg_.webp"
+        },
+        {
+          "sku_id": "12000060187897502",
+          "options": {
+            "Color": "FE-T6128",
+            "Compatibility by Model": "iPhone 15 Pro"
+          },
+          "price": {
+            "amount": 0.99,
+            "formatted": "$0.99",
+            "original_amount": 4.06,
+            "formatted_original": "$4.06",
+            "currency": "USD"
+          },
+          "in_stock": true,
+          "stock": 3,
+          "stock_text": "Only 3 left",
+          "max_per_order": 1,
+          "image_url": "https://ae-pic-a1.aliexpress-media.com/kf/S0a2d16ef569d4b6aa9850e903d5bd3b8e.jpg_640x640.jpg_.webp"
+        },
+        {
+          "sku_id": "12000060187897501",
+          "options": {
+            "Color": "FE-T6128",
+            "Compatibility by Model": "iPhone 16 Pro"
+          },
+          "price": {
+            "amount": 0.99,
+            "formatted": "$0.99",
+            "original_amount": 4.04,
+            "formatted_original": "$4.04",
+            "currency": "USD"
+          },
+          "in_stock": true,
+          "stock": 1,
+          "stock_text": "Only 1 left",
+          "max_per_order": 1,
+          "image_url": "https://ae-pic-a1.aliexpress-media.com/kf/S0a2d16ef569d4b6aa9850e903d5bd3b8e.jpg_640x640.jpg_.webp"
+        }
+      ],
+      "specs": [
+        {
+          "name": "High-concerned chemical",
+          "value": "None"
+        },
+        {
+          "name": "Features",
+          "value": "Anti-Scratch"
+        },
+        {
+          "name": "Main Material",
+          "value": "Thermoplastic polyurethane"
+        }
+      ],
+      "shipping": {
+        "ship_from": "China",
+        "ship_to_country": "US",
+        "method": "AliExpress Selection Standard",
+        "fee": 1.99,
+        "formatted_fee": "$1.99",
+        "delivery_days_min": 7,
+        "delivery_days_max": 11,
+        "estimated_delivery": {
+          "from": "Nov. 19",
+          "to": "Nov. 23"
+        },
+        "tracking": true,
+        "delay_compensation": "$1.00",
+        "notes": [
+          "Tracking available",
+          "Fastest delivery in 7 days",
+          "(77.6% ≤ 9 days)"
+        ]
+      },
+      "package": {
+        "weight_kg": 0.046,
+        "length_cm": 18,
+        "width_cm": 12,
+        "height_cm": 1,
+        "processing_days": 7
+      },
+      "highlights": [
+        "313 people gave it a positive review"
+      ],
+      "policies": [
+        "Free returns within 90 days",
+        "Fast delivery",
+        "Shop sustainably"
+      ],
+      "seller": {
+        "seller_id": "2678280160",
+        "store_id": "1103573332",
+        "store_name": "Stone's Store",
+        "logo_url": "https://ae-pic-a1.aliexpress-media.com/kf/Se90fceedf9d34ad1a8979283c98a1e45I/144x144.png",
+        "is_top_rated": false,
+        "is_local_seller": false,
+        "benefits": [
+          {
+            "title": "positive reviews",
+            "value": "100.0%"
+          }
+        ]
+      },
+      "qa": {
+        "total_count": 1,
+        "questions": [
+          {
+            "question": "How do I order 5 of each model... or do I need to make multiple purchases?",
+            "asked_at": "11 Sep 2026",
+            "answer": "You have to buy one of each, it's not a pack.",
+            "answered_at": "20 Sep 2026",
+            "answer_count": 1
+          }
+        ]
+      },
+      "description_ref": "MTAwNTAxMjU5NDI1NjQyNnxTN2E4NmVjMjU3MjgwNDk5NjlhNGUwNTIyYTMwMTNjZjViLmpzb258ODMzYzIwNjJlNzM4ZWQ0OWE3MTcwNDQ2ODIzZWIzMTl8MjY3ODI4MDE2MA"
+    },
+    "meta": {
+      "endpoint_family": "product"
+    }
+  }
+}

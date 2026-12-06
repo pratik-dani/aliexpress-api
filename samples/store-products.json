@@ -1,0 +1,77 @@
+{
+  "params": {
+    "seller_id": "2678280160",
+    "store_id": "1103573332"
+  },
+  "response": {
+    "success": true,
+    "data": {
+      "seller_id": "2678280160",
+      "store_id": "1103573332",
+      "complete": false,
+      "count": 66,
+      "products": [
+        {
+          "product_id": "1005013410711596",
+          "title": "4/8PCS Reusable Carpet Anti-Slip Pads, Easy-to-Install Rug Grippers, Prevent Slipping, Curling, and Shifting, Durable Floor",
+          "url": "https://www.aliexpress.com/item/1005013410711596.html",
+          "image_url": "https://ae-pic-a1.aliexpress-media.com/kf/S2cfcec6d994b4d178b94533b294a3c18A.jpg",
+          "price": {
+            "amount": 2.85,
+            "currency": "USD",
+            "formatted": "$2.85"
+          },
+          "original_price": {
+            "amount": 6.7,
+            "currency": "USD",
+            "formatted": "$6.70"
+          },
+          "discount_percent": 57,
+          "rating": 4.9,
+          "sold_text": "5,000+ sold"
+        },
+        {
+          "product_id": "1005013410775435",
+          "title": "LEYDUN Squid Jig EGI Lures 90mm 7.6g UV Luminous Octopus Cuttlefish Bait Built-in Sound Bead Sharp Hook Saltwater Sea Fishing",
+          "url": "https://www.aliexpress.com/item/1005013410775435.html",
+          "image_url": "https://ae-pic-a1.aliexpress-media.com/kf/Sb427f6d1b9e2481d8b9644a17497b8a1T.jpg",
+          "price": {
+            "amount": 2.52,
+            "currency": "USD",
+            "formatted": "$2.52"
+          },
+          "original_price": {
+            "amount": 5.93,
+            "currency": "USD",
+            "formatted": "$5.93"
+          },
+          "discount_percent": 57,
+          "rating": 4.9,
+          "sold_text": "10,000+ sold"
+        },
+        {
+          "product_id": "1005013410757482",
+          "title": "Cartoon Press-to-change-expression Jikikawa Hachiware Usagi Keychain Pendant Cute Doll Backpack Decoration Pendant",
+          "url": "https://www.aliexpress.com/item/1005013410757482.html",
+          "image_url": "https://ae-pic-a1.aliexpress-media.com/kf/S019adff5bd3c4e2e90f58d33cae1eed3f.jpg",
+          "price": {
+            "amount": 2.72,
+            "currency": "USD",
+            "formatted": "$2.72"
+          },
+          "original_price": {
+            "amount": 5.44,
+            "currency": "USD",
+            "formatted": "$5.44"
+          },
+          "discount_percent": 50,
+          "rating": 4.9,
+          "sold_text": "4,000+ sold"
+        }
+      ]
+    },
+    "meta": {
+      "endpoint_family": "store_products"
+    }
+  }
+}

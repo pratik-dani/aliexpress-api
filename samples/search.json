@@ -1,0 +1,169 @@
+{
+  "params": {
+    "query": "wireless earbuds",
+    "page": "1",
+    "sort": "orders"
+  },
+  "response": {
+    "success": true,
+    "data": {
+      "query": "wireless earbuds",
+      "sort": "orders",
+      "page": 1,
+      "page_size": 60,
+      "total_results": 16557,
+      "has_more": true,
+      "results": [
+        {
+          "product_id": "3256812408115438",
+          "title": "HTC NE79 TWS Bluetooth 6.0 Earbuds AI Translation 135 Languages ENC Noise Cancelling HiFi Stereo Headphones with LED Display",
+          "url": "https://www.aliexpress.com/item/3256812408115438.html",
+          "image_url": "https://ae-pic-a1.aliexpress-media.com/kf/Sff7e4be36c804173b8bf2ad0f4a81b0bA.png",
+          "image_urls": [
+            "https://ae-pic-a1.aliexpress-media.com/kf/Sff7e4be36c804173b8bf2ad0f4a81b0bA.png",
+            "https://ae-pic-a1.aliexpress-media.com/kf/S25359d9379c446fda439fce29d51cb2dr.jpg",
+            "https://ae-pic-a1.aliexpress-media.com/kf/S1c0239287fab4907bc957afb4c622d22z.jpg"
+          ],
+          "price": {
+            "amount": 4.35,
+            "currency": "USD",
+            "formatted": "US $4.35"
+          },
+          "original_price": {
+            "amount": 17.31,
+            "currency": "USD",
+            "formatted": "US $17.31"
+          },
+          "discount_percent": 74,
+          "rating": 4.9,
+          "sold_count": 17921,
+          "sold_text": "10,000+ sold",
+          "selling_points": [
+            "Fastest delivery in 6 days"
+          ],
+          "promotion": "Dollar Express",
+          "is_sponsored": false
+        },
+        {
+          "product_id": "3256812972305397",
+          "title": "2026 New Air 3【 Pro3 】 Bluetooth Wireless Earbuds With Heart Rate Monitoring, Active Noise Cancellation Headphones, Waterproof for Daily Use, For IPhone IOS Smartphone, Gaming /Sports /Fitness Earphones.",
+          "url": "https://www.aliexpress.com/item/3256812972305397.html",
+          "image_url": "https://ae-pic-a1.aliexpress-media.com/kf/Sa57a4580c1274b01988d5df3fa8e76cbx.jpg",
+          "image_urls": [
+            "https://ae-pic-a1.aliexpress-media.com/kf/Sa57a4580c1274b01988d5df3fa8e76cbx.jpg",
+            "https://ae-pic-a1.aliexpress-media.com/kf/Sd4e396cd1abe4e8abdd18af12559e993Y.jpg",
+            "https://ae-pic-a1.aliexpress-media.com/kf/S5aa455871a95472c965645aeb8b56df35.jpg"
+          ],
+          "price": {
+            "amount": 23.19,
+            "currency": "USD",
+            "formatted": "US $23.19"
+          },
+          "original_price": {
+            "amount": 57.51,
+            "currency": "USD",
+            "formatted": "US $57.51"
+          },
+          "discount_percent": 59,
+          "rating": 4.9,
+          "sold_count": 250,
+          "sold_text": "250 sold",
+          "selling_points": [
+            "New shoppers save $34.32"
+          ],
+          "is_sponsored": false
+        },
+        {
+          "product_id": "3256812788548775",
+          "title": "Mini TWS Wireless Bluetooth Earbuds Powerful Active Noise Cancellation Built-In Hands-Free Mic for Music Playback Voice Calls",
+          "url": "https://www.aliexpress.com/item/3256812788548775.html",
+          "image_url": "https://ae-pic-a1.aliexpress-media.com/kf/Saa276ed3b48e4beea3f9e9f2f7a5b72ea.jpg",
+          "image_urls": [
+            "https://ae-pic-a1.aliexpress-media.com/kf/Saa276ed3b48e4beea3f9e9f2f7a5b72ea.jpg",
+            "https://ae-pic-a1.aliexpress-media.com/kf/S032bb2b8b0e04debb30b1a0a13485c79m.jpg",
+            "https://ae-pic-a1.aliexpress-media.com/kf/S816fbf0f27b1427383b61874195bbc54E.jpg"
+          ],
+          "price": {
+            "amount": 3.75,
+            "currency": "USD",
+            "formatted": "US $3.75"
+          },
+          "original_price": {
+            "amount": 7.51,
+            "currency": "USD",
+            "formatted": "US $7.51"
+          },
+          "discount_percent": 50,
+          "rating": 4.9,
+          "sold_count": 2078,
+          "sold_text": "2,000+ sold",
+          "selling_points": [
+            "Fastest delivery in 6 days",
+            "Extra 2% off with coins"
+          ],
+          "is_sponsored": false
+        }
+      ],
+      "facets": [
+        {
+          "title": "Deals & discounts",
+          "type": "switch",
+          "multi": true,
+          "options": [
+            {
+              "label": "Free shipping",
+              "value": "filterCode:freeshipping",
+              "selected": false
+            }
+          ]
+        },
+        {
+          "title": "Delivery & service",
+          "type": "switch",
+          "multi": true,
+          "options": [
+            {
+              "label": "Local+",
+              "value": "filterCode:shipfrom",
+              "selected": false
+            },
+            {
+              "label": "Choice",
+              "value": "filterCode:choice_atm",
+              "selected": false
+            }
+          ]
+        },
+        {
+          "title": "Quality & trust",
+          "type": "switch",
+          "multi": true,
+          "options": [
+            {
+              "label": "& up",
+              "value": "filterCode:4StarRating",
+              "selected": false
+            }
+          ]
+        }
+      ],
+      "sort_options": [
+        {
+          "value": "default",
+          "label": "Best matches"
+        },
+        {
+          "value": "orders",
+          "label": "Popular"
+        },
+        {
+          "value": "price_asc",
+          "label": "Price (Low to high)"
+        }
+      ]
+    },
+    "meta": {
+      "endpoint_family": "search"
+    }
+  }
+}

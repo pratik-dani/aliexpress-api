@@ -1,0 +1,134 @@
+{
+  "params": {
+    "product_id": "3256812407941674",
+    "page": 1,
+    "page_size": 20,
+    "filter": "all"
+  },
+  "response": {
+    "success": true,
+    "data": {
+      "product_id": "3256812407941674",
+      "filter": "all",
+      "page": 1,
+      "page_size": 20,
+      "total_pages": 4,
+      "total_results": 80,
+      "rating": {
+        "average": 4.9,
+        "positive_percent": 97.5,
+        "total": 80,
+        "distribution": {
+          "1": {
+            "count": 0,
+            "percent": 0
+          },
+          "2": {
+            "count": 0,
+            "percent": 0
+          },
+          "3": {
+            "count": 8,
+            "percent": 2.5
+          },
+          "4": {
+            "count": 31,
+            "percent": 9.5
+          },
+          "5": {
+            "count": 287,
+            "percent": 88
+          }
+        }
+      },
+      "filters": [
+        {
+          "filter": "additional",
+          "count": 1
+        },
+        {
+          "filter": "local",
+          "count": 13
+        },
+        {
+          "filter": "image",
+          "count": 37
+        }
+      ],
+      "impressions": [
+        {
+          "text": "beautiful design",
+          "count": 12,
+          "positive": true
+        },
+        {
+          "text": "cute design",
+          "count": 9,
+          "positive": true
+        },
+        {
+          "text": "cute design",
+          "count": 9,
+          "positive": true
+        }
+      ],
+      "reviews": [
+        {
+          "review_id": "60098782011991242",
+          "buyer_name": "z***r",
+          "buyer_country": "US",
+          "rating": 5,
+          "text": "Just like in the mail, my daughter really liked it, and it arrived in about 10 days, I recommend 5 stars.",
+          "translated_text": "Just like in the mail, my daughter really liked it, and it arrived in about 10 days, i recommend 5 stars.",
+          "date": "24 Aug 2026",
+          "helpful_votes": 0,
+          "unhelpful_votes": 0,
+          "sku_info": "Color:FE-T6128 Compatibility by Model:iPhone 13 Pro Max",
+          "logistics": "AliExpress Super Economy Global",
+          "review_type": "REVIEW",
+          "purchase_suggestion": "Buy the same"
+        },
+        {
+          "review_id": "60098613526091242",
+          "buyer_name": "z***r",
+          "buyer_country": "US",
+          "rating": 5,
+          "text": "Amaziiiingggg, i’m in love with everything, good quality, fast shipping too     I recommend for everyone 100%",
+          "translated_text": "Amaziiiingggg, i’m in love with everything, good quality, fast shipping too     i recommend for everyone 100%",
+          "date": "24 Aug 2026",
+          "helpful_votes": 0,
+          "unhelpful_votes": 0,
+          "sku_info": "Color:FE-T6128 Compatibility by Model:iPhone 14 Pro Max",
+          "logistics": "AliExpress Super Economy Global",
+          "review_type": "REVIEW",
+          "purchase_suggestion": "Buy the same",
+          "images": [
+            "https://ae-pic-a1.aliexpress-media.com/kf/A114ee2a40fae4c1187e4820812fca4000.png",
+            "https://ae-pic-a1.aliexpress-media.com/kf/Aa5d3a27c35504eb288414db95cb2ea893.png"
+          ]
+        },
+        {
+          "review_id": "30106801736261602",
+          "buyer_name": "l***l",
+          "buyer_country": "US",
+          "rating": 5,
+          "text": "it took way longer than it said it would but its okayy because it’s really really cuteee",
+          "translated_text": "It took way longer than it said it would but its okayy because it’s really really cuteee",
+          "date": "17 Sep 2026",
+          "helpful_votes": 0,
+          "unhelpful_votes": 0,
+          "sku_info": "Color:Antique White Compatibility by Model:iPhone 14",
+          "logistics": "AliExpress Selection Standard Shipping",
+          "review_type": "REVIEW",
+          "purchase_suggestion": "Buy the same",
+          "images": [
+            "https://ae-pic-a1.aliexpress-media.com/kf/A6e7041fcb3dd45f2b18644b37c29d6e04.jpg"
+          ]
+        }
+      ]
+    },
+    "meta": {
+      "endpoint_family": "reviews"
+    }
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "params": {
+    "query": "phone"
+  },
+  "response": {
+    "success": true,
+    "data": {
+      "query": "phone",
+      "suggestions": [
+        "phone case",
+        "phones mobile",
+        "phones android smartphones"
+      ]
+    },
+    "meta": {
+      "endpoint_family": "autocomplete"
+    }
+  }
+}

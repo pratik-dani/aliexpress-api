@@ -1,0 +1,38 @@
+{
+  "params": {
+    "seller_id": "2678280160",
+    "store_id": "1103573332"
+  },
+  "response": {
+    "success": true,
+    "data": {
+      "seller_id": "2678280160",
+      "store_id": "1103573332",
+      "badges": [
+        {
+          "title": "Items as description",
+          "value": "5.0",
+          "above_category_average": true
+        },
+        {
+          "title": "Communication",
+          "value": "4.8",
+          "above_category_average": true
+        },
+        {
+          "title": "positive reviews",
+          "value": "100.0%",
+          "above_category_average": true
+        }
+      ],
+      "highlights": [
+        "32.0K followers",
+        "2-year old store"
+      ],
+      "seller_country": "CN"
+    },
+    "meta": {
+      "endpoint_family": "store_benefits"
+    }
+  }
+}

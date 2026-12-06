@@ -1,0 +1,33 @@
+{
+  "params": {
+    "description_ref": "MTAwNTAxMjU5NDI1NjQyNnxTN2E4NmVjMjU3MjgwNDk5NjlhNGUwNTIyYTMwMTNjZjViLmpzb258ODMzYzIwNjJlNzM4ZWQ0OWE3MTcwNDQ2ODIzZWIzMTl8MjY3ODI4MDE2MA"
+  },
+  "response": {
+    "success": true,
+    "data": {
+      "text": "INS Korean Polka Dots Candy Color Soft TPU Phone Case for iPhone 18 17 16 15 14 13 12 Pro Max 16E 17E 18Pro Silicone cream Cover",
+      "images": [
+        "https://ae-pic-a1.aliexpress-media.com/kf/Sb8917597b08046b1b5279cfa1a43fac4o.jpg",
+        "https://ae-pic-a1.aliexpress-media.com/kf/S89ac12d4040f4dd8802e4d4609f1b503C.jpg",
+        "https://ae-pic-a1.aliexpress-media.com/kf/S0a2d16ef569d4b6aa9850e903d5bd3b8e.jpg"
+      ],
+      "blocks": [
+        {
+          "type": "text",
+          "content": "INS Korean Polka Dots Candy Color Soft TPU Phone Case for iPhone 18 17 16 15 14 13 12 Pro Max 16E 17E 18Pro Silicone cream Cover"
+        },
+        {
+          "type": "image",
+          "url": "https://ae-pic-a1.aliexpress-media.com/kf/Sb8917597b08046b1b5279cfa1a43fac4o.jpg"
+        },
+        {
+          "type": "image",
+          "url": "https://ae-pic-a1.aliexpress-media.com/kf/S89ac12d4040f4dd8802e4d4609f1b503C.jpg"
+        }
+      ]
+    },
+    "meta": {
+      "endpoint_family": "description"
+    }
+  }
+}

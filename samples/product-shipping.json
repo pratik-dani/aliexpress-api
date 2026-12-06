@@ -1,0 +1,32 @@
+{
+  "params": {
+    "product_id": "3256812407941674",
+    "country": "DE"
+  },
+  "response": {
+    "success": true,
+    "data": {
+      "product_id": "3256812407941674",
+      "ship_to_country": "DE",
+      "options": [
+        {
+          "method": "CAINIAO_FULFILLMENT_STD",
+          "fee": 1.99,
+          "currency": "USD",
+          "formatted_fee": "US $1.99",
+          "is_free": false,
+          "free_shipping_threshold": "US $10.00",
+          "estimated_delivery": "Nov 18 - 20",
+          "ship_from_country": "CN",
+          "guaranteed_delivery_days": 90,
+          "delay_compensation": "US $1.13",
+          "free_return": false,
+          "cash_on_delivery": false
+        }
+      ]
+    },
+    "meta": {
+      "endpoint_family": "shipping"
+    }
+  }
+}

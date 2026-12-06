@@ -1,0 +1,28 @@
+{
+  "params": {
+    "seller_id": "2678280160",
+    "store_id": "1103573332"
+  },
+  "response": {
+    "success": true,
+    "data": {
+      "seller_id": "2678280160",
+      "store_id": "1103573332",
+      "name": "Stone's Store",
+      "logo_url": "https://ae-pic-a1.aliexpress-media.com/kf/Se90fceedf9d34ad1a8979283c98a1e45I/144x144.png",
+      "followers": 31997,
+      "is_top_brand": false,
+      "status": "available",
+      "store_type": "other",
+      "on_vacation": false,
+      "tabs": [
+        "Home",
+        "All items",
+        "11.11 Sale"
+      ]
+    },
+    "meta": {
+      "endpoint_family": "store"
+    }
+  }
+}
